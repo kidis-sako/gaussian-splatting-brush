@@ -52,18 +52,23 @@ which makes the speed/quality/memory trade-off explicit and reproducible.
 
 Held-out evaluation view at step 30,000:
 
-Truck evaluation render, step 30,000
+![Truck evaluation render, step 30,000](docs/renders/truck_step30000_view1.png)
 
 A second held-out view at step 30,000:
 
-Truck evaluation render, second view, step 30,000
+![Truck evaluation render, second view, step 30,000](docs/renders/truck_step30000_view2.png)
+
+### Additional viewpoints (step 30,000)
+
+| Front | Rear |
+| --- | --- |
+| ![Truck evaluation render, front, step 30,000](docs/renders/truck_step30000_front.png) | ![Truck evaluation render, rear, step 30,000](docs/renders/truck_step30000_rear.png) |
 
 ### Training progression (same held-out view)
 
-
-| Step 5,000                          | Step 30,000                          |
-| ----------------------------------- | ------------------------------------ |
-| Truck evaluation render, step 5,000 | Truck evaluation render, step 30,000 |
+| Step 5,000 | Step 30,000 |
+| --- | --- |
+| ![Truck evaluation render, step 5,000](docs/renders/truck_step05000_view1.png) | ![Truck evaluation render, step 30,000](docs/renders/truck_step30000_view1.png) |
 
 
 
