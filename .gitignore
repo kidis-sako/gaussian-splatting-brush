@@ -1,0 +1,11 @@
+# Large / regenerable / third-party assets (not tracked)
+data/
+output/
+target/
+*.exe
+*.ply
+
+# Keep curated showcase renders
+!docs/
+!docs/renders/
+!docs/renders/*.png
